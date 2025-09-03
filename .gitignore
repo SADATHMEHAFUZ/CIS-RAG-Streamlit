@@ -1,0 +1,15 @@
+# Ignore Python compiled files
+*.pyc
+__pycache__/
+
+# Ignore virtual environment folder
+venv/
+
+# Ignore local environment variables file
+.env
+
+# Ignore node_modules if you have a frontend
+node_modules/
+
+# Ignore PDFs folder if you don't want to commit uploaded PDFs
+pdfs/
